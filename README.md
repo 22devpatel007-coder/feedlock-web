@@ -1,6 +1,6 @@
 # Feedlock Web
 
-Official landing page, interactive app walkthrough, rendered 30-second walkthrough video, and SEO / GEO / AEO assets for **Feedlock** — the free, open-source, offline-first Android app that stops infinite Instagram Reels scrolling.
+Official landing page, live interactive Android preview, rendered 24-second animated walkthrough film, and SEO / GEO / AEO assets for **Feedlock** — the free, open-source, offline-first Android app that stops infinite Instagram Reels scrolling.
 
 - App source repository: https://github.com/22devpatel007-coder/scroll-control
 - Live URL (GitHub Pages default): https://22devpatel007-coder.github.io/feedlock-web/
