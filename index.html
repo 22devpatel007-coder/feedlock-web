@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feedlock — Stop Instagram Reels Infinite Scrolling on Android (Free &amp; Offline)</title>
+  <meta name="description" content="Feedlock is a free, open-source Android app that stops infinite Instagram Reels scrolling with a 10-second pause screen, smart session cooldowns, and Focus Tasks on the lock screen. No ads, no Accessibility Service, no INTERNET permission." />
+  <meta name="keywords" content="stop Instagram Reels infinite scrolling Android, Instagram scroll blocker Android, Instagram cooldown timer app, free Reels blocker no ads, Instagram blocker without Accessibility Service, privacy-first screen time app Android, open source doomscrolling app, Feedlock" />
+  <meta name="author" content="Dev Patel" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="theme-color" content="#0D0D0F" />
+  <link rel="canonical" href="https://22devpatel007-coder.github.io/feedlock-web/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Feedlock" />
+  <meta property="og:title" content="Feedlock — Stop Instagram Reels Infinite Scrolling on Android" />
+  <meta property="og:description" content="Smart cooldowns replace endless scrolling with your pending tasks. Free, open source, zero ads, no Accessibility Service, and 100% offline." />
+  <meta property="og:url" content="https://22devpatel007-coder.github.io/feedlock-web/" />
+  <meta property="og:image" content="https://22devpatel007-coder.github.io/feedlock-web/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Feedlock Android app screens showing pause screen, cooldown lock screen with Focus Tasks, and usage dashboard." />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Feedlock — Stop Instagram Reels Infinite Scrolling on Android" />
+  <meta name="twitter:description" content="10-second pause screen, smart 20/30-min cooldowns, and Focus Tasks on the lock screen. 100% offline Android app." />
+  <meta name="twitter:image" content="https://22devpatel007-coder.github.io/feedlock-web/assets/og-image.png" />
+
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="alternate" type="text/plain" title="LLMs.txt" href="https://22devpatel007-coder.github.io/feedlock-web/llms.txt" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+
+  <!-- Structured Data: SoftwareApplication, VideoObject, HowTo, FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://22devpatel007-coder.github.io/feedlock-web/#app",
+        "name": "Feedlock",
+        "applicationCategory": "ProductivityApplication",
+        "operatingSystem": "Android",
+        "description": "Free, open-source, offline-first Android app that stops infinite Instagram Reels scrolling using a 10-second pause screen, smart session cooldowns, and a native lock screen showing your pending Focus Tasks.",
+        "url": "https://22devpatel007-coder.github.io/feedlock-web/",
+        "downloadUrl": "https://github.com/22devpatel007-coder/scroll-control",
+        "softwareVersion": "1.0.0",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "featureList": [
+          "10-second pause screen with your top pending task",
+          "Smart session cooldowns (8m triggers 20m lock, 10m triggers 30m lock, 20m hard stop)",
+          "Native cooldown lock screen with inline Focus Tasks Done button",
+          "Projects tracker with step checklists and dashboard spotlight",
+          "Daily goal progress ring, streak counter, and 7-day history",
+          "Quick-capture idea reminders and task notification actions",
+          "Shareable daily and weekly PNG progress cards",
+          "100% offline local storage with no INTERNET or Accessibility Service permission"
+        ],
+        "screenshot": [
+          "https://22devpatel007-coder.github.io/feedlock-web/assets/screenshots/pause-screen.jpg",
+          "https://22devpatel007-coder.github.io/feedlock-web/assets/screenshots/lock-screen.jpg",
+          "https://22devpatel007-coder.github.io/feedlock-web/assets/screenshots/dashboard.jpg",
+          "https://22devpatel007-coder.github.io/feedlock-web/assets/screenshots/tasks.jpg"
+        ],
+        "author": {
+          "@type": "Person",
+          "name": "Dev Patel",
+          "url": "https://github.com/22devpatel007-coder"
+        },
+        "sameAs": [
+          "https://github.com/22devpatel007-coder/scroll-control",
+          "https://github.com/22devpatel007-coder/feedlock-web"
+        ]
+      },
+      {
+        "@type": "VideoObject",
+        "name": "How Feedlock Stops Instagram Reels Infinite Scrolling",
+        "description": "A 30-second walkthrough of Feedlock on Android showing the 10-second pause screen, smart cooldown rules, cooldown lock screen with Focus Tasks, and dashboard project tracking.",
+        "thumbnailUrl": [
+          "https://22devpatel007-coder.github.io/feedlock-web/assets/video/feedlock-poster.jpg"
+        ],
+        "uploadDate": "2026-12-28T00:00:00Z",
+        "duration": "PT30S",
+        "contentUrl": "https://22devpatel007-coder.github.io/feedlock-web/assets/video/feedlock-walkthrough.mp4",
+        "embedUrl": "https://22devpatel007-coder.github.io/feedlock-web/#walkthrough-video-section"
+      },
+      {
+        "@type": "HowTo",
+        "name": "How to Set Up Feedlock on Android",
+        "description": "Build and run Feedlock on an Android device in four steps with zero accounts or cloud setup.",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "Clone the source repository",
+            "text": "Clone https://github.com/22devpatel007-coder/scroll-control and run flutter pub get."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "Build and install on Android",
+            "text": "Connect an Android phone with USB debugging enabled and run flutter run or flutter build apk --release."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "Grant four local permissions",
+            "text": "Allow Usage Access, Display Over Other Apps, Ignore Battery Optimization, and Notifications from the onboarding screen."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 4,
+            "name": "Add tasks and your active project",
+            "text": "Create prioritized Focus Tasks and a project so Feedlock replaces Instagram cooldowns with meaningful work."
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I stop Instagram Reels infinite scrolling on Android without blocking my DMs?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Feedlock lets you open Instagram normally for quick checks and messages under 8 minutes while pausing you for 10 seconds before you scroll. If a session runs past 8 or 10 minutes, Feedlock triggers a 20- or 30-minute cooldown lock screen showing your pending tasks so you break the loop without deleting Instagram."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Feedlock need Accessibility Service or my Instagram password?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Feedlock uses Android's standard UsageEvents API polled once per second to detect foreground Instagram usage. It does not request BIND_ACCESSIBILITY_SERVICE, does not declare the INTERNET permission, and never asks for your Instagram login or password."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Feedlock free with no ads?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Feedlock is free and open-source on GitHub with no ads, no subscriptions, no accounts, and no cloud sync. Every usage stat, task, and project stays locally on your phone in Android SharedPreferences."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do Feedlock cooldown rules work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sessions under 15 seconds are ignored, and reopening Instagram within 90 seconds resumes the same session. Sessions from 15 seconds to under 8 minutes have no cooldown. Exiting after 8 to 10 minutes starts a 20-minute cooldown, 10 to 20 minutes starts a 30-minute cooldown, and reaching 20 minutes triggers an immediate 30-minute hard stop."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is Feedlock different from NoScroll, one sec, ScreenZen, or AppBlock?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Unlike ad-supported or subscription Reels blockers, Feedlock is open source, works 100% offline with zero INTERNET permission, skips Accessibility Service entirely, and turns every cooldown lock screen into an interactive list of your Focus Tasks and active project steps."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Feedlock work on iPhone?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not currently. Feedlock is built specifically for Android using Flutter and native Kotlin APIs (UsageEvents and system overlays) so monitoring and task locking work reliably without routing Instagram through a custom browser."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Feedlock home">
+        <img src="./assets/favicon.svg" alt="Feedlock logo" width="28" height="28" />
+        <span>Feedlock</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#walkthrough-video-section">Preview</a>
+        <a href="#cooldown-rules">Rules</a>
+        <a href="#features">Features</a>
+        <a href="#compare">Compare</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#walkthrough-video-section" class="btn btn-secondary btn-sm">Watch demo</a>
+        <a href="https://github.com/22devpatel007-coder/scroll-control" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">Get on GitHub</a>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="7" x2="21" y2="7" />
+            <line x1="3" y1="17" x2="21" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+      <a href="#walkthrough-video-section">Preview Video</a>
+      <a href="#interactive-walkthrough">How It Works</a>
+      <a href="#cooldown-rules">Cooldown Rules</a>
+      <a href="#features">Features</a>
+      <a href="#compare">Compare</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#faq">FAQ</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-eyebrow">Open-source Android digital wellbeing</p>
+          <h1>Stop endless Instagram Reels. Work on what matters.</h1>
+          <p class="hero-lead">
+            Feedlock pauses you before you scroll, locks Instagram with smart cooldowns after long sessions, and puts your pending Focus Tasks right on the lock screen — completely offline.
+          </p>
+          <div class="hero-ctas">
+            <a href="https://github.com/22devpatel007-coder/scroll-control" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+              View source &amp; build APK
+            </a>
+            <a href="#walkthrough-video-section" class="btn btn-secondary">
+              Watch 30s walkthrough
+            </a>
+          </div>
+          <div class="hero-proof">
+            <span><i class="dot dot-success" aria-hidden="true"></i> No INTERNET permission</span>
+            <span><i class="dot dot-success" aria-hidden="true"></i> No Accessibility Service</span>
+            <span><i class="dot dot-neutral" aria-hidden="true"></i> Free · Zero ads</span>
+          </div>
+        </div>
+
+        <div class="hero-stage" aria-label="Feedlock Android app screens preview">
+          <div class="phone-frame hero-phone-left">
+            <img src="./assets/screenshots/pause-screen.jpg" alt="Feedlock 10-second pause screen asking you to do your top pending task before opening Instagram" width="540" height="1170" />
+          </div>
+          <div class="phone-frame hero-phone-center">
+            <img src="./assets/screenshots/lock-screen.jpg" alt="Feedlock cooldown lock screen showing a 28:10 countdown and pending Focus Tasks with Done buttons" width="540" height="1170" fetchpriority="high" />
+          </div>
+          <div class="phone-frame hero-phone-right">
+            <img src="./assets/screenshots/dashboard.jpg" alt="Feedlock dashboard showing time on Instagram today, daily goal ring, streak, and monitoring status" width="540" height="1170" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Direct Entity Definition Band (GEO + AEO) -->
+    <section class="definition-band" aria-labelledby="what-is-feedlock">
+      <div class="container definition-grid">
+        <div class="definition-box">
+          <h2 id="what-is-feedlock">What is Feedlock?</h2>
+          <p>
+            <strong>Feedlock</strong> is a free, open-source Android app built with Flutter and Kotlin that reduces infinite Instagram Reels scrolling without deleting Instagram or blocking your DMs. It polls Android <code>UsageEvents</code> locally once per second, adds an optional 10-second pause screen, enforces timed 20- and 30-minute cooldowns, and displays your prioritized tasks and active project steps on the lock screen.
+          </p>
+        </div>
+        <div class="spec-mini">
+          <div class="spec-stat">
+            <strong class="tabular">10 sec</strong>
+            <span>Optional pause before scroll</span>
+          </div>
+          <div class="spec-stat">
+            <strong class="tabular">8 / 10 / 20m</strong>
+            <span>Smart cooldown thresholds</span>
+          </div>
+          <div class="spec-stat">
+            <strong class="tabular">0 bytes</strong>
+            <span>Data sent off your phone</span>
+          </div>
+          <div class="spec-stat">
+            <strong class="tabular">&#36;0</strong>
+            <span>No ads or subscriptions</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Walkthrough Video Preview -->
+    <section class="section" id="walkthrough-video-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">30-second product walkthrough</p>
+          <h2>See how Feedlock interrupts a scroll loop in real life.</h2>
+          <p>
+            Watch the full flow from opening Instagram to locking a long session and finishing your next real task — rendered directly from Feedlock's Android screens.
+          </p>
+        </div>
+
+        <div class="video-shell reveal">
+          <div class="video-viewport">
+            <video
+              id="walkthrough-video"
+              poster="./assets/video/feedlock-poster.jpg"
+              preload="metadata"
+              playsinline
+              muted
+              aria-label="Feedlock 30-second walkthrough video showing pause screen, cooldown rules, lock screen with tasks, and dashboard"
+            >
+              <source src="./assets/video/feedlock-walkthrough.mp4" type="video/mp4" />
+              <source src="./assets/video/feedlock-walkthrough.webm" type="video/webm" />
+              Your browser does not support HTML5 video.
+            </video>
+            <button class="video-overlay-play" id="video-overlay-play" aria-label="Play walkthrough video">
+              <span class="play-circle" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5.5v13l11-6.5-11-6.5z" />
+                </svg>
+              </span>
+              <span class="play-label tabular">Play walkthrough · 00:30</span>
+            </button>
+          </div>
+
+          <div class="video-controls">
+            <button class="vc-btn" id="vc-play" type="button" aria-label="Play walkthrough video">Play</button>
+            <div class="vc-progress" id="vc-progress" role="slider" aria-label="Video progress" aria-valuemin="0" aria-valuemax="30" aria-valuenow="0">
+              <div class="vc-track">
+                <div class="vc-fill" id="vc-fill"></div>
+              </div>
+            </div>
+            <span class="vc-time tabular" id="vc-time">00:00 / 00:30</span>
+            <button class="vc-btn" id="vc-mute" type="button">Muted</button>
+            <a class="vc-btn" href="./assets/video/feedlock-walkthrough.mp4" download>MP4</a>
+          </div>
+
+          <div class="video-chapters" role="group" aria-label="Video chapters">
+            <button class="chapter-btn active" type="button" data-start="0">
+              <span class="chapter-num tabular">00:00</span>
+              <span class="chapter-name">Overview</span>
+            </button>
+            <button class="chapter-btn" type="button" data-start="5">
+              <span class="chapter-num tabular">00:05</span>
+              <span class="chapter-name">Pause screen</span>
+            </button>
+            <button class="chapter-btn" type="button" data-start="10">
+              <span class="chapter-num tabular">00:10</span>
+              <span class="chapter-name">Cooldown rules</span>
+            </button>
+            <button class="chapter-btn" type="button" data-start="15">
+              <span class="chapter-num tabular">00:15</span>
+              <span class="chapter-name">Lock + tasks</span>
+            </button>
+            <button class="chapter-btn" type="button" data-start="20">
+              <span class="chapter-num tabular">00:20</span>
+              <span class="chapter-name">Dashboard</span>
+            </button>
+            <button class="chapter-btn" type="button" data-start="25">
+              <span class="chapter-num tabular">00:25</span>
+              <span class="chapter-name">Zero tracking</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Screenshot Walkthrough -->
+    <section class="section" id="interactive-walkthrough">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">Interactive preview</p>
+          <h2>Step through every screen before you install.</h2>
+          <p>Click any moment below to inspect the real Android interface.</p>
+        </div>
+
+        <div class="sim-grid reveal">
+          <div class="sim-steps" role="tablist" aria-label="Feedlock app screens">
+            <button
+              class="sim-step active"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              data-src="./assets/screenshots/pause-screen.jpg"
+              data-alt="Feedlock 10-second pause screen displaying Take review from owner"
+              data-caption="10-second pause overlay triggered when opening Instagram. Shows your top pending task with Do this task or Continue."
+            >
+              <div class="sim-step-top">
+                <span class="sim-step-title">1. Open Instagram → Pause Screen</span>
+                <span class="sim-step-tag tag-warn">10s</span>
+              </div>
+              <p>Breaks automatic thumb muscle memory by surfacing your single most important task before the feed appears.</p>
+            </button>
+
+            <button
+              class="sim-step"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-src="./assets/screenshots/lock-screen.jpg"
+              data-alt="Feedlock cooldown lock screen displaying 28:10 countdown and Focus Tasks"
+              data-caption="Native Android lock screen shown during cooldown with live countdown and inline Done buttons for pending tasks."
+            >
+              <div class="sim-step-top">
+                <span class="sim-step-title">2. Long Session → Cooldown Lock</span>
+                <span class="sim-step-tag tag-danger">Locked</span>
+              </div>
+              <p>Replaces endless Reels with a clear countdown timer and your Focus Tasks — mark items Done straight from the overlay.</p>
+            </button>
+
+            <button
+              class="sim-step"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-src="./assets/screenshots/dashboard.jpg"
+              data-alt="Feedlock dashboard showing 22 minutes used, daily goal ring, and 60-day streak"
+              data-caption="Main dashboard with monitoring status pill, today's Instagram usage, daily goal ring, and cooldown state."
+            >
+              <div class="sim-step-top">
+                <span class="sim-step-title">3. Check Progress → Dashboard</span>
+                <span class="sim-step-tag tag-success">Tracking</span>
+              </div>
+              <p>See time on Instagram today against your daily goal, active cooldown status, and your current project next step.</p>
+            </button>
+
+            <button
+              class="sim-step"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-src="./assets/screenshots/dashboard-2.jpg"
+              data-alt="Feedlock 7-day history list, pending tasks preview, and pause screen toggle"
+              data-caption="Last 7 days usage breakdown with opens per day, task preview, and a quick toggle for the pause screen."
+            >
+              <div class="sim-step-top">
+                <span class="sim-step-title">4. Spot Patterns → 7-Day History</span>
+                <span class="sim-step-tag">Insights</span>
+              </div>
+              <p>Track how often you open Instagram across the week and turn the 10-second pause screen on or off anytime.</p>
+            </button>
+
+            <button
+              class="sim-step"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-src="./assets/screenshots/tasks.jpg"
+              data-alt="Feedlock tasks list showing High and Medium priority tasks with due times"
+              data-caption="Focused task list with priority badges, due timestamps, optional notes, and reminder notifications."
+            >
+              <div class="sim-step-top">
+                <span class="sim-step-title">5. Act Instead → Focus Tasks</span>
+                <span class="sim-step-tag tag-success">Action</span>
+              </div>
+              <p>Organize work with High/Medium/Low priority, due times, descriptions, and notification actions: Done, Snooze 10 min, Details.</p>
+            </button>
+          </div>
+
+          <div class="sim-preview">
+            <div class="phone-frame sim-phone">
+              <img
+                id="sim-phone-img"
+                src="./assets/screenshots/pause-screen.jpg"
+                alt="Feedlock 10-second pause screen displaying Take review from owner"
+                width="540"
+                height="1170"
+                loading="lazy"
+              />
+            </div>
+            <p class="sim-caption" id="sim-caption">
+              10-second pause overlay triggered when opening Instagram. Shows your top pending task with Do this task or Continue.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Exact Cooldown Rules -->
+    <section class="section" id="cooldown-rules">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">Calibrated friction</p>
+          <h2>How do Feedlock's cooldown rules work?</h2>
+          <p>
+            Short intentional opens stay completely unobstructed so your DMs still work. Longer scrolling sessions automatically earn a cooling-off period.
+          </p>
+        </div>
+
+        <div class="rules-grid reveal">
+          <div class="rule-card">
+            <span class="rule-dur tabular">Under 15 sec</span>
+            <strong class="rule-out">Ignored</strong>
+            <p class="rule-desc">Accidental taps and quick notification checks do not count as a session.</p>
+          </div>
+          <div class="rule-card">
+            <span class="rule-dur tabular">15 sec – 8 min</span>
+            <strong class="rule-out is-success">No cooldown</strong>
+            <p class="rule-desc">Reply to messages or check a post sent by a friend without getting locked out.</p>
+          </div>
+          <div class="rule-card">
+            <span class="rule-dur tabular">8 – 10 min</span>
+            <strong class="rule-out is-warning tabular">20-min lock</strong>
+            <p class="rule-desc">When you exit Instagram, a 20-minute cooldown begins automatically.</p>
+          </div>
+          <div class="rule-card">
+            <span class="rule-dur tabular">10 – 20 min</span>
+            <strong class="rule-out is-danger tabular">30-min lock</strong>
+            <p class="rule-desc">Exiting a long session triggers a 30-minute cooldown with your Focus Tasks.</p>
+          </div>
+          <div class="rule-card">
+            <span class="rule-dur tabular">Hits 20 min</span>
+            <strong class="rule-out is-danger">Hard stop</strong>
+            <p class="rule-desc">Instagram locks immediately mid-session for 30 minutes to end the spiral.</p>
+          </div>
+        </div>
+
+        <div class="rules-note reveal">
+          <strong>Anti-loop protection:</strong> Leaving Instagram and reopening it within <strong class="tabular">90 seconds</strong> resumes the existing session timer — so quick app-switching cannot reset your limit.
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Features -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">Designed for real life</p>
+          <h2>Built to redirect your attention, not just punish it.</h2>
+          <p>
+            Every screen follows one quiet dark design system with zero streaks gimmicks, zero popups, and zero clutter.
+          </p>
+        </div>
+
+        <div class="features-grid reveal">
+          <article class="feature-card">
+            <span class="feature-index tabular">01</span>
+            <h3>Focus Tasks on the lock screen</h3>
+            <p>When Instagram enters cooldown, your prioritized tasks appear right beneath the countdown. Mark a task Done immediately without switching apps or losing momentum.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-index tabular">02</span>
+            <h3>Projects &amp; next-step clarity</h3>
+            <p>Capture project ideas with notes ("What I understood"), break them into up to 20 actionable steps, track Idea / Building / Done status, and surface your active next step on Home.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-index tabular">03</span>
+            <h3>Daily goal ring &amp; 7-day history</h3>
+            <p>Monitor today's Instagram minutes against your daily target, watch streaks build, review opens per day over the last 7 days, and export clean shareable PNG progress cards.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-index tabular">04</span>
+            <h3>Quick-capture ideas &amp; reminders</h3>
+            <p>Save raw ideas directly from the notification shade, schedule customizable daily reminder slots, and manage tasks with Done, Snooze 10 min, and Details notification actions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comparison Table (GEO / High-Intent SEO) -->
+    <section class="section" id="compare">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">Transparent comparison</p>
+          <h2>How does Feedlock compare to other Reels blockers on Android?</h2>
+          <p>
+            A side-by-side look based on each app's public permissions, pricing model, and core workflow.
+          </p>
+        </div>
+
+        <div class="table-wrap reveal">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th scope="col">Feature</th>
+                <th scope="col" class="col-feedlock">Feedlock</th>
+                <th scope="col">NoScroll</th>
+                <th scope="col">ScreenZen / one sec</th>
+                <th scope="col">AppBlock</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Price</td>
+                <td class="col-feedlock"><span class="val-yes">Free &amp; open source</span></td>
+                <td>Free w/ ads; IAP</td>
+                <td>Free tier; paid upgrades</td>
+                <td>Free tier; subscription</td>
+              </tr>
+              <tr>
+                <td>Ads inside the app</td>
+                <td class="col-feedlock"><span class="val-yes">None</span></td>
+                <td>Yes (free tier)</td>
+                <td>None</td>
+                <td>Varies by tier</td>
+              </tr>
+              <tr>
+                <td>Requires Accessibility Service</td>
+                <td class="col-feedlock"><span class="val-yes">No (uses UsageEvents)</span></td>
+                <td>Yes (to detect Reels)</td>
+                <td>Commonly used on Android</td>
+                <td>Yes for strict blocking</td>
+              </tr>
+              <tr>
+                <td>Declares INTERNET permission</td>
+                <td class="col-feedlock"><span class="val-yes">No — 100% offline</span></td>
+                <td>Yes</td>
+                <td>Yes</td>
+                <td>Yes</td>
+              </tr>
+              <tr>
+                <td>10s pause before opening</td>
+                <td class="col-feedlock"><span class="val-yes">Yes (toggleable)</span></td>
+                <td>Optional limits</td>
+                <td><span class="val-yes">Yes</span></td>
+                <td>Schedule/limit focus</td>
+              </tr>
+              <tr>
+                <td>Built-in Focus Tasks on lock screen</td>
+                <td class="col-feedlock"><span class="val-yes">Yes (mark Done inline)</span></td>
+                <td><span class="val-no">No</span></td>
+                <td><span class="val-no">No</span></td>
+                <td><span class="val-no">No</span></td>
+              </tr>
+              <tr>
+                <td>Built-in Projects &amp; step checklists</td>
+                <td class="col-feedlock"><span class="val-yes">Yes</span></td>
+                <td><span class="val-no">No</span></td>
+                <td><span class="val-no">No</span></td>
+                <td><span class="val-no">No</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="compare-footnote">
+          Public competitor capabilities summarized from Google Play listings and official websites. Feedlock details verified directly from <code>AndroidManifest.xml</code> and repository source code.
+        </p>
+      </div>
+    </section>
+
+    <!-- Privacy & Permissions -->
+    <section class="section" id="privacy">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">Auditable privacy</p>
+          <h2>No internet permission. No Accessibility Service. Nothing leaves your phone.</h2>
+          <p>
+            Most screen-time blockers ask to read your entire screen. Feedlock is intentionally built so it physically cannot inspect your messages or send data to any server.
+          </p>
+        </div>
+
+        <div class="privacy-grid reveal">
+          <div class="privacy-panel">
+            <h3>Permissions requested (4 required, 1 optional)</h3>
+            <ul class="perm-list">
+              <li>
+                <strong>Usage Access <span class="perm-code">PACKAGE_USAGE_STATS</span></strong>
+                <span>Polls foreground app transitions once per second to measure Instagram sessions.</span>
+              </li>
+              <li>
+                <strong>Display Over Other Apps <span class="perm-code">SYSTEM_ALERT_WINDOW</span></strong>
+                <span>Renders the 10-second pause screen and cooldown lock overlay with your tasks.</span>
+              </li>
+              <li>
+                <strong>Ignore Battery Optimization <span class="perm-code">REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</span></strong>
+                <span>Prevents Android from silently killing the local monitoring service.</span>
+              </li>
+              <li>
+                <strong>Notifications <span class="perm-code">POST_NOTIFICATIONS</span></strong>
+                <span>Delivers monitoring status, task reminders, and optional idea capture alerts.</span>
+              </li>
+              <li>
+                <strong>Exact Alarms (optional) <span class="perm-code">SCHEDULE_EXACT_ALARM</span></strong>
+                <span>Delivers exact-time reminders; falls back to inexact alarms if declined.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="privacy-panel">
+            <h3>Explicitly never requested</h3>
+            <ul class="perm-list">
+              <li>
+                <strong>No <span class="perm-code">INTERNET</span> permission</strong>
+                <span>Zero servers, zero analytics SDKs, zero cloud sync, zero ads. Data stays in local Android <code>SharedPreferences</code>.</span>
+              </li>
+              <li>
+                <strong>No <span class="perm-code">BIND_ACCESSIBILITY_SERVICE</span></strong>
+                <span>Cannot read DMs, comments, screen text, or keystrokes inside any app.</span>
+              </li>
+              <li>
+                <strong>No Instagram login or password</strong>
+                <span>Never asks for your account credentials, cookies, or OAuth tokens.</span>
+              </li>
+              <li>
+                <strong>No camera, mic, contacts, or location</strong>
+                <span>Minimal permission surface you can audit line-by-line in the open-source repo.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HowTo Setup -->
+    <section class="section" id="setup">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">Open-source setup</p>
+          <h2>How do you install and run Feedlock on Android?</h2>
+          <p>
+            Build straight from source in minutes with Flutter and Android Studio.
+          </p>
+        </div>
+
+        <ol class="steps-list reveal">
+          <li>
+            <h3>Clone the repo</h3>
+            <p>Pull <code>scroll-control</code> from GitHub and install dependencies with <code>flutter pub get</code>.</p>
+          </li>
+          <li>
+            <h3>Run on your phone</h3>
+            <p>Enable USB debugging on Android and run <code>flutter run</code> or build with <code>flutter build apk --release</code>.</p>
+          </li>
+          <li>
+            <h3>Grant permissions</h3>
+            <p>Approve Usage Access, Overlay, Battery Optimization, and Notifications on first launch. Monitoring starts automatically.</p>
+          </li>
+          <li>
+            <h3>Add tasks &amp; projects</h3>
+            <p>Add 3 pending Focus Tasks and one active Project so cooldown locks push you straight into meaningful work.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- FAQ (AEO) -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">Questions &amp; answers</p>
+          <h2>Frequently asked questions</h2>
+          <p>Clear, direct answers about privacy, cooldown limits, and compatibility.</p>
+        </div>
+
+        <div class="faq-list reveal">
+          <details class="faq-item" open>
+            <summary>How do I stop Instagram Reels infinite scrolling on Android without blocking my DMs?</summary>
+            <p class="faq-answer">
+              Feedlock lets you open Instagram normally for quick checks and messages under 8 minutes while pausing you for 10 seconds before you scroll. If a session runs past 8 or 10 minutes, Feedlock triggers a 20- or 30-minute cooldown lock screen displaying your pending tasks so you break the loop without deleting Instagram.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Does Feedlock need Accessibility Service or my Instagram password?</summary>
+            <p class="faq-answer">
+              No. Feedlock uses Android's standard <code>UsageEvents</code> API polled once per second to detect when Instagram is in the foreground. It never requests <code>BIND_ACCESSIBILITY_SERVICE</code>, does not declare the <code>INTERNET</code> permission, and never asks for your Instagram login or password.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Is Feedlock really free with no ads?</summary>
+            <p class="faq-answer">
+              Yes. Feedlock is free and open-source on GitHub with no ads, no paywalls, no accounts, and no cloud tracking. Every usage stat, task, and project stays locally on your phone inside Android <code>SharedPreferences</code>.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>What happens when I reach a cooldown limit?</summary>
+            <p class="faq-answer">
+              Exiting Instagram after 8 to 10 minutes triggers a 20-minute cooldown. Exiting after 10 to 20 minutes triggers a 30-minute cooldown. Reaching 20 minutes in one session immediately locks Instagram with a 30-minute cooldown and shows your Focus Tasks with an inline Done button.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>How is Feedlock different from NoScroll, one sec, ScreenZen, or AppBlock?</summary>
+            <p class="faq-answer">
+              Unlike ad-supported or subscription Reels blockers, Feedlock is open source, works 100% offline with zero <code>INTERNET</code> permission, skips Accessibility Service entirely, and pairs timed cooldowns with built-in Focus Tasks and active Projects right on the lock screen.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Does Feedlock work on iPhone?</summary>
+            <p class="faq-answer">
+              Not currently. Feedlock is built specifically for Android using Flutter and native Kotlin APIs (<code>UsageEvents</code> and system overlays) so background monitoring and task locking work reliably without wrapping Instagram in a custom browser.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-panel reveal">
+          <h2>Keep your chats. Reclaim your hours.</h2>
+          <p>
+            Inspect the code, build the APK on your own phone, and stop giving endless evenings to the Reels feed.
+          </p>
+          <div class="cta-actions">
+            <a href="https://github.com/22devpatel007-coder/scroll-control" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+              Explore Feedlock on GitHub
+            </a>
+            <a href="./privacy.html" class="btn btn-secondary">
+              Read privacy audit
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Feedlock · Open-source, offline-first Android app by Dev Patel</span>
+      <div class="footer-links">
+        <a href="https://github.com/22devpatel007-coder/scroll-control" target="_blank" rel="noopener noreferrer">App Source</a>
+        <a href="https://github.com/22devpatel007-coder/feedlock-web" target="_blank" rel="noopener noreferrer">Site Repo</a>
+        <a href="./privacy.html">Privacy</a>
+        <a href="./llms.txt">llms.txt</a>
+        <a href="./sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
