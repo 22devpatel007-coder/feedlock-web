@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Feedlock (100% Offline Android App)</title>
+  <meta name="description" content="Feedlock does not collect, transmit, or sell personal data. It does not declare Android INTERNET or Accessibility Service permissions. Everything stays in local SharedPreferences." />
+  <link rel="canonical" href="https://22devpatel007-coder.github.io/feedlock-web/privacy.html" />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <header class="site-header scrolled">
+    <div class="container nav-inner">
+      <a href="./" class="brand">
+        <img src="./assets/favicon.svg" alt="Feedlock icon" width="28" height="28" />
+        <span>Feedlock</span>
+      </a>
+      <div class="nav-actions">
+        <a href="./" class="btn btn-secondary btn-sm">Back to home</a>
+        <a href="https://github.com/22devpatel007-coder/scroll-control" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container prose-page">
+    <h1>Privacy Policy</h1>
+    <p class="prose-meta">Effective date: December 28, 2026 · App package: <code>com.devpatel.feedlock</code></p>
+
+    <p><strong>Short version:</strong> Feedlock collects zero data, uses zero servers, shows zero ads, and never connects to the internet. Every usage stat, task, project, and setting stays strictly on your Android phone.</p>
+
+    <h2>1. Data We Collect</h2>
+    <p>None. Feedlock has no account system, no analytics SDK, no crash telemetry, no advertising SDK, and no backend server. It does not even declare Android's <code>INTERNET</code> permission in its manifest.</p>
+
+    <h2>2. Where Your Data Is Stored</h2>
+    <p>All data you create inside Feedlock — Instagram session durations, cooldown states, tasks, projects, quick-capture ideas, and daily goal preferences — is stored exclusively on your device inside local Android <code>SharedPreferences</code>. Uninstalling the app or clearing its storage permanently deletes all of it.</p>
+
+    <h2>3. Android Permissions Used</h2>
+    <ul>
+      <li><strong>Usage Access</strong> (<code>PACKAGE_USAGE_STATS</code>): Used locally to detect when Instagram moves to the foreground or background so session timers and cooldowns work.</li>
+      <li><strong>Display Over Other Apps</strong> (<code>SYSTEM_ALERT_WINDOW</code>): Used to render the 10-second pause screen and cooldown lock screen overlay with your pending tasks.</li>
+      <li><strong>Ignore Battery Optimization</strong> (<code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code>): Keeps the local monitoring foreground service reliable across Android power management.</li>
+      <li><strong>Notifications</strong> (<code>POST_NOTIFICATIONS</code>): Shows task reminders, monitoring status, and optional quick-capture notifications.</li>
+      <li><strong>Exact Alarms</strong> (<code>SCHEDULE_EXACT_ALARM</code>, optional): Schedules exact-time task reminders. If unavailable, reminders fall back to inexact alarms.</li>
+    </ul>
+
+    <h2>4. Permissions We Explicitly Do Not Use</h2>
+    <ul>
+      <li><code>INTERNET</code> — Feedlock cannot transmit data off your phone.</li>
+      <li><code>BIND_ACCESSIBILITY_SERVICE</code> — Feedlock cannot read your messages, screen text, passwords, or keystrokes.</li>
+      <li>No Instagram login, OAuth token, cookies, contacts, camera, microphone, or location access.</li>
+    </ul>
+
+    <h2>5. Shareable Progress Cards</h2>
+    <p>When you choose to share a daily or weekly progress card, Feedlock generates a PNG image locally on your phone and hands it to Android's native share sheet via <code>FileProvider</code>. Nothing is uploaded automatically.</p>
+
+    <h2>6. Open Source Verification</h2>
+    <p>Anyone can audit Feedlock's manifest, permissions, and local storage implementation in the public source repository at <a href="https://github.com/22devpatel007-coder/scroll-control" target="_blank" rel="noopener noreferrer" style="color: var(--text); text-decoration: underline;">github.com/22devpatel007-coder/scroll-control</a>.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Feedlock · 100% on-device Android app</span>
+      <div class="footer-links">
+        <a href="./">Home</a>
+        <a href="https://github.com/22devpatel007-coder/scroll-control" target="_blank" rel="noopener noreferrer">Source Code</a>
+        <a href="./llms.txt">llms.txt</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

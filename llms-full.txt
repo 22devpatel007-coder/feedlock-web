@@ -1,0 +1,73 @@
+# Feedlock — Complete Technical & Factual Reference
+
+> Feedlock is a free, open-source Android app built with Flutter and Kotlin that helps people stop infinite Instagram Reels scrolling without giving up privacy, paying subscriptions, or granting Accessibility Service access.
+
+Official Website: https://22devpatel007-coder.github.io/feedlock-web/
+Source Repository: https://github.com/22devpatel007-coder/scroll-control
+Website Repository: https://github.com/22devpatel007-coder/feedlock-web
+Platform: Android (uses native `UsageEvents`, foreground service, and system overlay APIs)
+Price: Free & open source (no ads, no subscriptions, no in-app purchases)
+Privacy Model: 100% offline / on-device (`SharedPreferences`); no `INTERNET` permission; no `AccessibilityService`; no account or Instagram password required.
+
+## Problem Feedlock Solves
+Instagram does not offer a built-in toggle to disable Reels or stop endless scrolling once you open the app to check a DM or reply to a friend. Most blockers either shut down the entire app permanently, show ads inside a "productivity" app, charge monthly subscriptions, or request broad `AccessibilityService` permission that can read screen content.
+
+Feedlock takes a calibrated approach: short intentional opens remain free, long scrolling sessions automatically trigger a timed cooldown, and the cooldown overlay surfaces your pending tasks and project steps so you immediately switch from passive scrolling to real work.
+
+## Exact Session & Cooldown Engine
+Monitored by `MonitorForegroundService.kt` polling Android `UsageEvents` every 1 second:
+1. Sessions under 15 seconds are ignored.
+2. Leaving and reopening Instagram within 90 seconds resumes the existing session timer.
+3. Sessions from 15 seconds to under 8 minutes end with no cooldown.
+4. Sessions from 8 minutes to under 10 minutes trigger a 20-minute cooldown lock screen.
+5. Sessions from 10 minutes to under 20 minutes trigger a 30-minute cooldown lock screen.
+6. Any active session reaching 20 minutes triggers an immediate hard stop and a 30-minute cooldown.
+
+## Core Features
+- **10-Second Pause Screen:** Appears before Instagram opens, displaying your top pending task with two actions ("Do this task" or "Continue"). Can be toggled off in Usage settings.
+- **Native Cooldown Lock Screen:** Shows remaining cooldown countdown in tabular figures and your prioritized Focus Tasks, allowing you to mark tasks Done straight from the overlay.
+- **Dashboard:** Shows time on Instagram today, daily goal ring, monitoring status pill, active cooldown banner when locked, current/suggested Project with progress bar and next step, and top 3 open tasks.
+- **Usage & Insights:** Tracks daily opens, minutes used, streak, time saved, and last 7 days with bar chart visualization.
+- **Projects & Quick-Capture Ideas:** Track ideas (`Idea`, `Building`, `Done`) with notes ("What I understood"), step checklists (up to 20 steps), dashboard spotlight, and configurable notification capture/reminders.
+- **Tasks & Reminders:** Priority levels (`High`, `Medium`, `Low`), optional descriptions (up to 500 characters), due times, and notification actions (`Done`, `Snooze 10 min`, `Details`).
+- **Shareable Progress Cards:** Export clean daily and weekly summary PNG cards locally via Android `FileProvider` (no upload required).
+
+## Android Permissions Audit
+Required:
+- `PACKAGE_USAGE_STATS` (Usage Access): detects when Instagram enters or leaves the foreground.
+- `SYSTEM_ALERT_WINDOW` (Display Over Other Apps): renders the pause screen and cooldown lock overlay.
+- `REQUEST_IGNORE_BATTERY_OPTIMIZATIONS`: prevents Android from killing the monitoring service.
+- `POST_NOTIFICATIONS`: delivers task reminders and quick-capture notifications.
+
+Optional:
+- `SCHEDULE_EXACT_ALARM`: schedules exact-time task reminders (falls back to inexact alarms otherwise).
+
+Explicitly Not Requested:
+- `INTERNET` (cannot send data off the device).
+- `BIND_ACCESSIBILITY_SERVICE` (cannot inspect screen text, chats, or keystrokes).
+- No Instagram login, OAuth token, or password.
+
+## Architecture
+- UI Layer: Flutter (Dart) with Material 3 Clean Dark UI (`#0D0D0F` background, `#18181B` surface, `#34343A` border, Inter typography with tabular figures).
+- Bridge: Single `MethodChannel` named `com.devpatel.feedlock/monitor`.
+- Native Layer: Kotlin foreground service (`MonitorForegroundService`), overlay services (`OverlayService`, `PauseOverlayService`), WorkManager watchdog (`WatchdogWorker`), AlarmManager receivers, and local `SharedPreferences` repositories.
+
+## Frequently Asked Questions
+
+### How do I stop Instagram Reels infinite scrolling on Android without blocking my DMs?
+Feedlock lets you open Instagram normally for quick checks and messages under 8 minutes while pausing you for 10 seconds before you scroll. If a session runs past 8 or 10 minutes, Feedlock triggers a 20- or 30-minute cooldown lock screen displaying your pending tasks so you break the loop without deleting Instagram.
+
+### Does Feedlock need Accessibility Service or my Instagram password?
+No. Feedlock uses Android's standard `UsageEvents` API to detect when Instagram is in the foreground, never requests `AccessibilityService`, never declares the `INTERNET` permission, and never asks for your Instagram login or password.
+
+### Is Feedlock really free with no ads?
+Yes. Feedlock is free and open-source on GitHub with no ads, no paywalls, no accounts, and no cloud tracking. Every usage stat, task, and project stays locally on your phone in `SharedPreferences`.
+
+### What happens when I reach a cooldown limit?
+When an Instagram session hits 8 to 10 minutes, Feedlock starts a 20-minute cooldown when you exit. At 10 to 20 minutes, it starts a 30-minute cooldown. Reaching 20 minutes in one session immediately locks Instagram with a 30-minute cooldown and displays your Focus Tasks with a Done button.
+
+### How is Feedlock different from NoScroll, one sec, ScreenZen, or AppBlock?
+Unlike ad-supported blockers or subscription-only apps, Feedlock is open source, works 100% offline with zero `INTERNET` permission, does not require `AccessibilityService`, and pairs timed cooldowns with built-in Focus Tasks and active Projects right on the lock screen.
+
+### Does Feedlock work on iPhone?
+Not currently. Feedlock is built specifically for Android because Android allows foreground usage detection (`UsageEvents`) and native task overlays without needing browser wrappers.
