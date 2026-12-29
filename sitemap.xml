@@ -8,11 +8,11 @@
     <priority>1.0</priority>
     <video:video>
       <video:thumbnail_loc>https://22devpatel007-coder.github.io/feedlock-web/assets/video/feedlock-poster.jpg</video:thumbnail_loc>
-      <video:title>Feedlock — Complete 38-Second Android Journey</video:title>
-      <video:description>Complete animated Android walkthrough showing opening Instagram, the 10-second pause screen, free DM checks under 8 minutes, drifting into Reels until 10:00, instant cooldown lock with Focus Task check-off, active project dashboard, and 7-day streak and time saved.</video:description>
+      <video:title>Feedlock — One-Shot Android Walkthrough with Voiceover</video:title>
+      <video:description>Unbroken 67-second narrated one-shot Android film showing opening Instagram, the 10-second pause screen, free DM checks under 8 minutes, Reels hitting 10:00, the 30-minute cooldown lock with inline Focus Task completion, daily goal ring and active project progress, and 7-day streak and time saved.</video:description>
       <video:content_loc>https://22devpatel007-coder.github.io/feedlock-web/assets/video/feedlock-walkthrough.mp4</video:content_loc>
-      <video:duration>38</video:duration>
-      <video:publication_date>2026-12-28</video:publication_date>
+      <video:duration>68</video:duration>
+      <video:publication_date>2026-12-29</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
