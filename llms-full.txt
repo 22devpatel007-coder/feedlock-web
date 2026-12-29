@@ -5,12 +5,22 @@
 Official Website: https://22devpatel007-coder.github.io/feedlock-web/
 Source Repository: https://github.com/22devpatel007-coder/scroll-control
 Website Repository: https://github.com/22devpatel007-coder/feedlock-web
+Walkthrough Film: 38-second animated Android journey (`assets/video/feedlock-walkthrough.mp4`)
+Last Updated: 2026-12-29
 Platform: Android (uses native `UsageEvents`, foreground service, and system overlay APIs)
 Price: Free & open source (no ads, no subscriptions, no in-app purchases)
 Privacy Model: 100% offline / on-device (`SharedPreferences`); no `INTERNET` permission; no `AccessibilityService`; no account or Instagram password required.
 
+## Common Everyday Queries Feedlock Answers
+- "How do I stop watching Instagram Reels without deleting Instagram?"
+- "How do I stop infinite scrolling on Instagram?"
+- "How can I watch less Reels and reduce Instagram screen time?"
+- "Is there a free Instagram Reel stop app for Android with no ads?"
+- "Why isn't Instagram's built-in daily time limit reminder enough?"
+- "How to break Reels addiction / stop doomscrolling on Android"
+
 ## Problem Feedlock Solves
-Instagram does not offer a built-in toggle to disable Reels or stop endless scrolling once you open the app to check a DM or reply to a friend. Most blockers either shut down the entire app permanently, show ads inside a "productivity" app, charge monthly subscriptions, or request broad `AccessibilityService` permission that can read screen content.
+Instagram does not offer a built-in toggle to disable Reels or stop endless scrolling once you open the app to check a DM or reply to a friend. Instagram's built-in daily time limit reminder is easy to dismiss in one tap. Most third-party blockers either shut down the entire app permanently, show ads inside a "productivity" app, charge monthly subscriptions, or request broad `AccessibilityService` permission that can read screen content.
 
 Feedlock takes a calibrated approach: short intentional opens remain free, long scrolling sessions automatically trigger a timed cooldown, and the cooldown overlay surfaces your pending tasks and project steps so you immediately switch from passive scrolling to real work.
 
@@ -53,6 +63,21 @@ Explicitly Not Requested:
 - Native Layer: Kotlin foreground service (`MonitorForegroundService`), overlay services (`OverlayService`, `PauseOverlayService`), WorkManager watchdog (`WatchdogWorker`), AlarmManager receivers, and local `SharedPreferences` repositories.
 
 ## Frequently Asked Questions
+
+### How do I stop watching Instagram Reels without deleting Instagram?
+Use Feedlock on Android to pause Instagram before scrolling and automatically lock it after long sessions (20-minute lock after 8 minutes, 30-minute lock after 10 minutes). You keep your messages and account without deleting the app.
+
+### How do I stop infinite scrolling on Instagram?
+Feedlock breaks the infinite scroll loop with a 10-second pause screen when you open Instagram, a 90-second anti-bypass resume timer, and a hard stop cooldown lock at 20 minutes that displays your real tasks instead.
+
+### How can I watch less Reels and reduce Instagram screen time?
+Set a realistic daily goal in Feedlock, keep the 10-second pause turned on, and let cooldown locks stop autopilot sessions. Feedlock tracks your daily minutes, streak, and 7-day progress so you watch less Reels every week.
+
+### Why isn't Instagram's built-in daily time limit enough?
+Instagram's built-in reminder can be dismissed in one tap and does not stop a single long session. Feedlock enforces a timed cooldown lock screen with your pending tasks so you actually step away.
+
+### Is there a free Instagram Reel stop app for Android?
+Yes. Feedlock is a completely free, ad-free, open-source Android app designed to stop endless Instagram Reels scrolling while keeping your DMs accessible.
 
 ### How do I stop Instagram Reels infinite scrolling on Android without blocking my DMs?
 Feedlock lets you open Instagram normally for quick checks and messages under 8 minutes while pausing you for 10 seconds before you scroll. If a session runs past 8 or 10 minutes, Feedlock triggers a 20- or 30-minute cooldown lock screen displaying your pending tasks so you break the loop without deleting Instagram.
