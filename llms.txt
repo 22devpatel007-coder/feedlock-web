@@ -5,17 +5,19 @@
 Feedlock runs locally on Android with Flutter for its UI and Kotlin for background monitoring, overlays, tasks, projects, and reminders. It does not declare Android's `INTERNET` permission, does not use `AccessibilityService`, has no ads, no subscriptions, no accounts, and stores every record on-device in Android `SharedPreferences`.
 
 ## Key Pages
-- [Landing Page & Interactive Walkthrough](https://22devpatel007-coder.github.io/feedlock-web/): Full product overview, live interactive Android phone preview, 24-second walkthrough film, cooldown rules, feature comparison, and FAQ.
+- [Landing Page & Interactive Walkthrough](https://22devpatel007-coder.github.io/feedlock-web/): Full product overview, 38-second animated Android journey film, cooldown rules, comparison, and FAQ.
 - [Privacy Policy](https://22devpatel007-coder.github.io/feedlock-web/privacy.html): Exact permissions breakdown and zero-data-collection guarantee.
 - [Extended Technical & FAQ Reference](https://22devpatel007-coder.github.io/feedlock-web/llms-full.txt): Complete factual documentation for search and AI citation systems.
 - [Android Source Code (GitHub)](https://github.com/22devpatel007-coder/scroll-control): Flutter + Kotlin source repository.
 
-## Demo Film Key Moments (24s, animated Android walkthrough)
-- 00:00–00:03: Open Instagram from Android launcher
-- 00:03–00:08: Feedlock 10-second pause screen intercepts before Reels load
-- 00:08–00:13: Reels scrolling session timer reaches 10:00
-- 00:13–00:18: Cooldown lock screen triggers; user checks off a Focus Task inline
-- 00:18–00:24: Feedlock Dashboard updates daily goal ring and active project progress
+## Demo Film Key Moments (38s, animated Android journey)
+- 00:00–00:04: Open Instagram from Android launcher
+- 00:04–00:09: Feedlock 10-second pause screen intercepts
+- 00:09–00:13: Quick DM check stays completely free under 8 minutes
+- 00:13–00:18: Reels scrolling session timer reaches 10:00
+- 00:18–00:24: Cooldown lock triggers; user checks off a Focus Task inline
+- 00:24–00:29: Dashboard updates daily goal ring and active project progress
+- 00:29–00:38: Usage screen displays 7-day bar chart, 14-day streak, and 4h 20m saved
 
 ## Cooldown Rules (Verified)
 - Session under 15 seconds: ignored (prevents accidental opens from counting).
