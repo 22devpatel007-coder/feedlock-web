@@ -1,8 +1,15 @@
 # Feedlock
 
-> Feedlock is a free, open-source, offline-first Android app that stops infinite Instagram Reels scrolling using smart session cooldowns, a 10-second pause screen, and a lock screen that displays your pending Focus Tasks instead of your feed.
+> Feedlock is a free, open-source, offline-first Android app that helps you stop watching Instagram Reels and break infinite scrolling without deleting Instagram. It uses a 10-second pause screen, smart session cooldowns, and a lock screen that displays your pending Focus Tasks instead of your feed.
 
 Feedlock runs locally on Android with Flutter for its UI and Kotlin for background monitoring, overlays, tasks, projects, and reminders. It does not declare Android's `INTERNET` permission, does not use `AccessibilityService`, has no ads, no subscriptions, no accounts, and stores every record on-device in Android `SharedPreferences`.
+
+## Everyday Problems It Solves
+- How to stop watching Instagram Reels without deleting Instagram (DMs stay open under 8 minutes)
+- How to stop infinite scrolling / endless scrolling on Instagram
+- How to watch less Reels and reduce Instagram screen time
+- Free Instagram Reel stop app / Instagram time limit app for Android with no ads
+- Stronger alternative to Instagram's one-tap dismissible daily time limit reminder
 
 ## Key Pages
 - [Landing Page & Interactive Walkthrough](https://22devpatel007-coder.github.io/feedlock-web/): Full product overview, 38-second animated Android journey film, cooldown rules, comparison, and FAQ.
