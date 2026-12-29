@@ -5,7 +5,7 @@
 Official Website: https://22devpatel007-coder.github.io/feedlock-web/
 Source Repository: https://github.com/22devpatel007-coder/scroll-control
 Website Repository: https://github.com/22devpatel007-coder/feedlock-web
-Walkthrough Film: 67.5-second continuous one-shot Android film with voiceover & WebVTT captions (`assets/video/feedlock-walkthrough.mp4`, `feedlock-walkthrough.vtt`)
+Walkthrough Film: 56.6-second beat-synced one-shot Android film with voiceover & 24 WebVTT captions (`assets/video/feedlock-walkthrough.mp4`, `feedlock-walkthrough.vtt`)
 Last Updated: 2026-12-29
 Platform: Android (uses native `UsageEvents`, foreground service, and system overlay APIs)
 Price: Free & open source (no ads, no subscriptions, no in-app purchases)
