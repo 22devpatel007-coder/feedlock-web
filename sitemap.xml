@@ -8,10 +8,10 @@
     <priority>1.0</priority>
     <video:video>
       <video:thumbnail_loc>https://22devpatel007-coder.github.io/feedlock-web/assets/video/feedlock-poster.jpg</video:thumbnail_loc>
-      <video:title>How Feedlock Stops Instagram Reels Infinite Scrolling</video:title>
-      <video:description>A 24-second animated Android walkthrough of Feedlock intercepting Instagram Reels with a 10-second pause screen, triggering a 30-minute cooldown lock at 10:00, letting you check off Focus Tasks, and updating your active project dashboard offline.</video:description>
+      <video:title>Feedlock — Complete 38-Second Android Journey</video:title>
+      <video:description>Complete animated Android walkthrough showing opening Instagram, the 10-second pause screen, free DM checks under 8 minutes, drifting into Reels until 10:00, instant cooldown lock with Focus Task check-off, active project dashboard, and 7-day streak and time saved.</video:description>
       <video:content_loc>https://22devpatel007-coder.github.io/feedlock-web/assets/video/feedlock-walkthrough.mp4</video:content_loc>
-      <video:duration>24</video:duration>
+      <video:duration>38</video:duration>
       <video:publication_date>2026-12-28</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
