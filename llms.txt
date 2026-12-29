@@ -17,15 +17,15 @@ Feedlock runs locally on Android with Flutter for its UI and Kotlin for backgrou
 - [Extended Technical & FAQ Reference](https://22devpatel007-coder.github.io/feedlock-web/llms-full.txt): Complete factual documentation for search and AI citation systems.
 - [Android Source Code (GitHub)](https://github.com/22devpatel007-coder/scroll-control): Flutter + Kotlin source repository.
 
-## One-Shot Film Timeline (67.5s, narrated with voiceover & captions)
-- 00:00–00:06: Open Instagram from Android launcher
-- 00:06–00:14: Feedlock 10-second pause screen intercepts
-- 00:14–00:22: Quick DM check stays completely free under 8 minutes
-- 00:22–00:32: Reels scrolling session timer reaches 10:00
-- 00:32–00:41: Cooldown lock triggers; user checks off a Focus Task inline
-- 00:41–00:49: Dashboard updates daily goal ring and active project progress
-- 00:49–00:57: Usage screen displays 7-day bar chart, 14-day streak, and 4h 20m saved
-- 00:57–01:08: Privacy guarantees and closing wordmark
+## One-Shot Film Timeline (56.6s, 24 beat-synced voiceover cues & captions)
+- 00:00–00:05: Open Instagram from Android launcher
+- 00:05–00:13: Feedlock 10-second pause screen intercepts and highlights top task
+- 00:13–00:19: Quick DM check stays completely free under 8 minutes
+- 00:19–00:28: Reels timer climbs, warns amber at 8:00, stops red at 10:00
+- 00:28–00:35: 30-minute cooldown lock triggers; user taps Done inline
+- 00:35–00:41: Dashboard fills daily goal ring and completes active project
+- 00:41–00:46: Usage screen grows 7-day bar chart, 14-day streak, and 4h 20m saved
+- 00:46–00:57: Privacy guarantees reveal one by one with closing wordmark
 
 ## Cooldown Rules (Verified)
 - Session under 15 seconds: ignored (prevents accidental opens from counting).
