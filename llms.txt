@@ -10,6 +10,13 @@ Feedlock runs locally on Android with Flutter for its UI and Kotlin for backgrou
 - [Extended Technical & FAQ Reference](https://22devpatel007-coder.github.io/feedlock-web/llms-full.txt): Complete factual documentation for search and AI citation systems.
 - [Android Source Code (GitHub)](https://github.com/22devpatel007-coder/scroll-control): Flutter + Kotlin source repository.
 
+## Demo Film Key Moments (24s, animated Android walkthrough)
+- 00:00–00:03: Open Instagram from Android launcher
+- 00:03–00:08: Feedlock 10-second pause screen intercepts before Reels load
+- 00:08–00:13: Reels scrolling session timer reaches 10:00
+- 00:13–00:18: Cooldown lock screen triggers; user checks off a Focus Task inline
+- 00:18–00:24: Feedlock Dashboard updates daily goal ring and active project progress
+
 ## Cooldown Rules (Verified)
 - Session under 15 seconds: ignored (prevents accidental opens from counting).
 - Reopen Instagram within 90 seconds: resumes the same session timer.

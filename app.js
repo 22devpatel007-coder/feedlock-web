@@ -154,9 +154,8 @@
     });
   });
 
-  // Product Film Video Player Controls
+  // Product Film Video Player Controls (autoplays muted loop)
   const video = document.getElementById("film-video");
-  const playOverlay = document.getElementById("film-play");
   const playBtn = document.getElementById("film-toggle");
   const scrub = document.getElementById("film-scrub");
   const fill = document.getElementById("film-fill");
@@ -167,7 +166,6 @@
     const syncPlay = () => {
       const playing = !video.paused && !video.ended;
       if (playBtn) playBtn.textContent = playing ? "Pause" : "Play";
-      playOverlay?.classList.toggle("hidden", playing);
     };
 
     const toggle = () => {
@@ -178,12 +176,12 @@
       }
     };
 
-    playOverlay?.addEventListener("click", toggle);
     playBtn?.addEventListener("click", toggle);
     video.addEventListener("click", toggle);
     video.addEventListener("play", syncPlay);
     video.addEventListener("pause", syncPlay);
     video.addEventListener("ended", syncPlay);
+    syncPlay();
 
     const chapStarts = [0, 3.2, 7.8, 12.6, 17.6];
     const markChapter = (t) => {
